@@ -11,7 +11,7 @@
 
 👉 **[Watch Demo Video](./Demo_Video.mp4)**
 
-40 sec me dekho - Year, Season, Sport aur Medal se live filtering kaise kaam karti hai.
+1 minute me dekho - Year, Season, Sport aur Medal se live filtering kaise kaam karti hai.
 
 ## 📂 What's Inside This Repo
 
